@@ -90,3 +90,56 @@ Double Click    /winapp[@packagename='Microsoft.WindowsCalculator']//button[@aut
 ```
 Double Click    /winapp[@packagename='Microsoft.WindowsCalculator']//button[@automationid='num1Button']    UpperRight    Right    100
 ```
+
+## Mouse Down
+Performs a mouse down action on an element. Is usually followed by a mouse move and a mouse up action, often to perform drag and drop operations.
+
+Parameters:
+- **Required**: RanoreXPath of the element that should get clicked.
+- Optional: The location where the element should be clicked. Possible values: `Center`, `CenterLeft`, `CenterRight`, `LowerCenter`, `LowerRight`, `LowerLeft`, `UpperCenter`, `UpperLeft`, `UpperRight`.
+- Optional: Which mouse button should be clicked. Possible values are listed on the corresponding [.NET framework page](https://msdn.microsoft.com/de-de/library/system.windows.forms.mousebuttons(v=vs.110).aspx).
+- Optional: The duration of the mouse movement to the click location in ms.
+
+Examples:
+```
+Mouse Down    /winapp[@packagename='Microsoft.WindowsCalculator']//button[@automationid='num1Button']
+```
+```
+Mouse Down    /winapp[@packagename='Microsoft.WindowsCalculator']//button[@automationid='num1Button']    LowerRight    Right    250
+```
+
+## Mouse Move
+Moves the mouse cursor to an element. Useful for drag and drop operations and to trigger hover-functionality.
+
+Parameters:
+- **Required**: RanoreXPath of the element that the mouse cursor is moved to.
+- Optional: The location where the element should be clicked. Possible values: `Center`, `CenterLeft`, `CenterRight`, `LowerCenter`, `LowerRight`, `LowerLeft`, `UpperCenter`, `UpperLeft`, `UpperRight`.
+- Optional: The duration of the mouse move in ms.
+
+Examples:
+```
+Mouse Move    /winapp[@packagename='Microsoft.WindowsCalculator']//button[@automationid='num1Button']
+```
+```
+Mouse Move    /winapp[@packagename='Microsoft.WindowsCalculator']//button[@automationid='num1Button']    UpperRight    150
+```
+
+## Mouse Up
+Performs a mouse up action. Usually preceded by a mouse down action.
+
+Parameters:
+- Optional: RanoreXPath of the element on which the mouse up action should be performed. Action is performed on current cursor location, if the RanoreXPath is omitted.
+- Optional: Which mouse button should be clicked. Possible values are listed on the corresponding [.NET framework page](https://msdn.microsoft.com/de-de/library/system.windows.forms.mousebuttons(v=vs.110).aspx).
+- Optional: The location where the element should be clicked. Possible values: `Center`, `CenterLeft`, `CenterRight`, `LowerCenter`, `LowerRight`, `LowerLeft`, `UpperCenter`, `UpperLeft`, `UpperRight`.
+- Optional: The duration of the mouse movement to the end location in ms.
+
+Examples:
+```
+Mouse Up
+```
+```
+Mouse Up    [@packagename='Microsoft.WindowsCalculator']//button[@automationid='num2Button']
+```
+```
+Mouse Up    [@packagename='Microsoft.WindowsCalculator']//button[@automationid='num2Button']    Right    UpperLeft    100
+```
