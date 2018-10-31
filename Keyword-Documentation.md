@@ -143,3 +143,24 @@ Mouse Up    [@packagename='Microsoft.WindowsCalculator']//button[@automationid='
 ```
 Mouse Up    [@packagename='Microsoft.WindowsCalculator']//button[@automationid='num2Button']    Right    UpperLeft    100
 ```
+
+## Key Shortcut
+Performs a key shortcut. The main difference to `Key Sequence` is that `Key Shortcut` doesn't need a RanoreXPath. This in turn means that you have to make sure yourself that your test execution knows how to wait for the correct system state before performing the key shortcut (e.g. you have to wait explicitly for the application to be opened before hitting the F1 key).
+
+Parameters:
+- **Required**: Key sequence that should get executed.
+
+Each key is represented by a single character or an escape group. To specify a single keyboard character, use the character itself (e.g. use "aBc" to press the keys A, B+Shift, and C after another). Only the '{' character has a special meaning and needs to be escaped by preceding it with another '{' (specify "{{" to issue a '{' key press).
+Escape groups, signaled by braces "{}", may be used to produce a key action with any of the keys specified by the [Keys enumeration](https://docs.microsoft.com/en-us/dotnet/api/system.windows.forms.keys?redirectedfrom=MSDN&view=netframework-4.7.2). "{Z}" means that the 'z' key should be pressed, and "{return}" or "{enter}" that the Return key is to be pressed.
+
+Additionally, in an escape group you can specify a modifier that determines whether the key should be hold down (e.g. {CONTROL down}), released (e.g. {shift up}), or pressed a number of times (e.g. {z 3}). In an escape group, key name and modifier must be separated by a single shift character.
+
+The keys A to Z set the key modifiers (ALT, CTRL, SHIFT) and in particular the shift key depending on their case, even if used in an escape group. If these keys should not modify the shift key state, wrap them into an escape group and add "key" to the character, e.g. "{Rkey}" to press the R key without changing the shift key state.
+
+Examples:
+```
+Key Shortcut    {F12}
+```
+```
+Key Shortcut    {RMenu down}q{RMenu up}
+```
