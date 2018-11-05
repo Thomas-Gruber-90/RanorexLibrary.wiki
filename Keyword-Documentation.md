@@ -258,3 +258,21 @@ Example:
 ```
 Set Attribute Value    /form[@controlname='RxMainFrame']//text[@accessiblename='Enter your name']    AccessibleValue    Dr. Strange
 ```
+
+## Validate Attribute Equal
+Validates that an attribute is equal to the specified value.
+
+Parameters:
+- **Required**: The RanoreXPath of the element.
+- **Required**: The attribute that should be validated.
+- **Required**: The value of the attribute that should be validated against.
+
+Example:
+```
+Validate Attribute Equal    /form[@controlname='RxMainFrame']/?/?/tabpage[@controlname='RxTabIntroduction']/text[@controlname='lblWelcomeMessage']    ControlText    Welcome, Dr. Strange!
+```
+
+## Validate Attribute Not Equal
+Validates that an attribute is not equal to the specified value.
+
+Similar the `Validate Attribute Equal` keyword, so look there for the documentation.
