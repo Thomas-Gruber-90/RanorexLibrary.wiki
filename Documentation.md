@@ -13,6 +13,9 @@ There are a few things that you have to install and double-check before you will
 - Install the Robot Framework
     - `ipy -X:Frames -m ensurepip`
     - `ipy -X:Frames -m pip install robotframework`
+- Download RanorexLibrary files
+    - Download the files of the RanorexLibrary and place them to a folder.
+    - Add the path to the RanorexLibrary to your IRONPYTHONPATH in your system environment variables.
 
 Now you should have everything in place to run a Robot test. Running a Robot file looks like this:
 `ipy32 -m robot myTest.robot`
