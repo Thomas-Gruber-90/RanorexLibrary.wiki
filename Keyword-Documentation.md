@@ -192,3 +192,20 @@ Key Shortcut    {F12}
 ```
 Key Shortcut    {RMenu down}q{RMenu up}
 ```
+
+## Wait For
+Waits for an element to exist.
+
+Waiting for an element is a common use case, and in some cases it has to be done explicitly, for example if a web page should be opened before navigating it using a `Key Shortcut`.
+
+Parameters:
+- **Required**: The RanoreXPath of the element that should be waited for.
+- Optional: The timeout of this search in ms. If the element isn't found within this time span, then the test case fails.
+
+Examples:
+```
+Wait For    /winapp[@packagename='Microsoft.WindowsCalculator']//button[@automationid='num5Button']
+```
+```
+Wait For    /winapp[@packagename='Microsoft.WindowsCalculator']//button[@automationid='num5Button']    5000
+```
