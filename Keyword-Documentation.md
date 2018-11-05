@@ -27,6 +27,29 @@ Example:
 Close Application    /winapp[@packagename='Microsoft.WindowsCalculator']    500
 ```
 
+## Start Browser
+Starts the specified browser.
+
+If you want to test specific browser versions, please use the `Run Application` keyword instead and give the path the the `.exe` file as parameter.
+
+Parameters:
+- **Required**: URL of the page that should be opened.
+- **Required**: The browser that should be used. Can be any of these values: `Chrome`, `Chromium`, `Firefox`, `Edge`, or `IE`. If you want to use another browser, use the `Run Application` keyword instead with the path to the executable file. Please note, however, that other browsers are not supported by Ranorex and you will most likely not get a dom to work with.
+- Optional: Command line arguments of the browser to start.
+- Optional: `True` if an already-existing browser has to be closed, `False` otherwise.
+- Optional: `True` if the browser window has to be opened in maximized mode, `False` otherwise.
+- Optional: `True` if the browser cache has to be cleared before opening, `False` otherwise.
+- Optional: `True` if the browser should be started in incognito mode, `False` otherwise.
+- Optional: `True` if the cookies should be cleared before opening, `False` otherwise.
+
+Examples:
+```
+Start Browser    www.ranorex.com    Firefox
+```
+```
+Start Browser    www.ranorex.com    Chrome    ${EMPTY}    False    True    false    yes    No
+```
+
 ## Click
 Performs a mouse click on a UI element.
 
