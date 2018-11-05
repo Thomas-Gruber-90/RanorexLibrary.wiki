@@ -209,3 +209,28 @@ Wait For    /winapp[@packagename='Microsoft.WindowsCalculator']//button[@automat
 ```
 Wait For    /winapp[@packagename='Microsoft.WindowsCalculator']//button[@automationid='num5Button']    5000
 ```
+
+## Get Attribute Value
+Returns an attribute value of a UI element as a string.
+
+Parameters:
+- **Required**: RanoreXPath of the element.
+- **Required**: Name of the attribute that should be returned.
+
+Example:
+```
+${retValue}    Get Attribute Value    /winapp[@packagename='Microsoft.WindowsCalculator']/?/?/text[@automationid='CalculatorResults']/container[@automationid='textContainer']    Caption
+```
+
+## Set Attribute Value
+Sets the value of an attribute of a UI element to a specific value.
+
+Parameters:
+- **Required**: RanoreXPath of the UI element.
+- **Required**: Attribute that should be set.
+- **Required**: New value of the attribute.
+
+Example:
+```
+Set Attribute Value    /form[@controlname='RxMainFrame']//text[@accessiblename='Enter your name']    AccessibleValue    Dr. Strange
+```
