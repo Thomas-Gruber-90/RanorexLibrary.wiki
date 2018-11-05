@@ -293,3 +293,16 @@ Add Device    Galaxy S7 Test Device    Android    WLAN    192.168.14.3
 ```
 Add Device    iPad 10 Test Device    iOS    USB    HT4AWJT01500
 ```
+
+## Run Mobile App
+Starts an application on a mobile device.
+
+Parameters:
+- **Required**: Name of the endpoint. Endpoint first hast to be added using the `Add Device` keyword.
+- **Required**: Application to start.
+- Optional: `True` if the application should be restarted, `False` if it should just be brought to the foreground if it is already running.
+
+Example:
+```
+Run Mobile App    Nexus 9    com.dropbox.android    False
+```
