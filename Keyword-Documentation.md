@@ -306,3 +306,8 @@ Example:
 ```
 Run Mobile App    Nexus 9    com.dropbox.android    False
 ```
+
+## Close Mobile App
+Closes an application that contains a specific element.
+
+Works in the same way as the `Close Application` keyword, look there for documentation.
