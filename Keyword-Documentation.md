@@ -50,6 +50,11 @@ Start Browser    www.ranorex.com    Firefox
 Start Browser    www.ranorex.com    Chrome    ${EMPTY}    False    True    false    yes    No
 ```
 
+## Close Browser
+Closes a browser window.
+
+Internally uses the `Close Application` keyword. See there for the corresponding documentation, as both keywords are used in the same way.
+
 ## Click
 Performs a mouse click on a UI element.
 
