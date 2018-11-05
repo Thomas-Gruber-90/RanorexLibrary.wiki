@@ -289,5 +289,7 @@ Parameters:
 Example:
 ```
 Add Device    Galaxy S7 Test Device    Android    WLAN    192.168.14.3
+```
+```
 Add Device    iPad 10 Test Device    iOS    USB    HT4AWJT01500
 ```
