@@ -276,3 +276,17 @@ Validate Attribute Equal    /form[@controlname='RxMainFrame']/?/?/tabpage[@contr
 Validates that an attribute is not equal to the specified value.
 
 Similar the `Validate Attribute Equal` keyword, so look there for the documentation.
+
+## Add Device
+Adds a device endpoint for testing iOS and Android applications.
+
+Parameters:
+- **Required**: Name of the endpoint. This value will be used in the `Run Mobile App` keyword to specify on which device the application has to be started.
+- **Required**: Has to be `Android` for Android devices and `iOS` for iOS devices.
+- **Required**: Has to bei either `WLAN` or `USB`, depending on how the device is connected to the machine that runs Robot.
+- **Required**: Has to be the IP address (if connected via WLAN) or the USB serial (if connected via USB).
+
+Example:
+```
+Add Device    Galaxy S7 Test Device    Android    WLAN    192.168.14.3
+```
