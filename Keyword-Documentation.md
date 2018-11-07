@@ -172,6 +172,27 @@ Mouse Up    [@packagename='Microsoft.WindowsCalculator']//button[@automationid='
 Mouse Up    [@packagename='Microsoft.WindowsCalculator']//button[@automationid='num2Button']    Right    UpperLeft    100
 ```
 
+## Drag and Drop
+Performs a drag-and-drop action.
+
+This keyword is an action consisting of a mouse down, a mouse movement, and a mouse up. It is usually used to perform drag-and-drop actions, but also other actions (like selecting many cells in a table etc.) can be performed using this keyword.
+
+Parameters:
+- **Required**: RanoreXPath of the source element.
+- **Required**: RanoreXPath of the destination element.
+- Optional: Where on the source element the mouse down action should happen. Possible values: Center, CenterLeft, CenterRight, LowerCenter, LowerRight, LowerLeft, UpperCenter, UpperLeft, UpperRight
+- Optional: Where on the destination element the mouse up action should happen. Possible values: Center, CenterLeft, CenterRight, LowerCenter, LowerRight, LowerLeft, UpperCenter, UpperLeft, UpperRight
+- Optional: How long it takes the mouse cursor to go to the surce element.
+- Optional: How long it takes the mouse cursor to move to the destination element.
+
+Examples:
+```
+Drag and Drop    form[@title='Desktop']/element[@class='ShellTabWindowClass']//element[@instance='1']/container[@caption='ShellView']/?/?/list/listitem[@automationid='0']    /form[@title='Desktop']/element[@class='ShellTabWindowClass']//element[@instance='1']/container[@caption='ShellView']/?/?/list/listitem[@automationid='4']
+```
+```
+Drag and Drop    form[@title='Desktop']/element[@class='ShellTabWindowClass']//element[@instance='1']/container[@caption='ShellView']/?/?/list/listitem[@automationid='0']    /form[@title='Desktop']/element[@class='ShellTabWindowClass']//element[@instance='1']/container[@caption='ShellView']/?/?/list/listitem[@automationid='4']    CenterLeft    UpperRight    300    1500
+```
+
 ## Key Sequence
 Enters a key sequence into a specified UI element.
 
