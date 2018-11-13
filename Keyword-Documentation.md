@@ -332,3 +332,54 @@ Run Mobile App    Nexus 9    com.dropbox.android    False
 Closes an application that contains a specific element.
 
 Works in the same way as the `Close Application` keyword, look there for documentation.
+
+## Touch
+Performs a touch on a mobile element.
+
+Very similar to the `Click` keyword.
+
+Parameters:
+- **Required**: RanoreXPath of the mobile element that should get touched.
+- Optional: The location where the element should be touched. Possible values: `Center`, `CenterLeft`, `CenterRight`, `LowerCenter`, `LowerRight`, `LowerLeft`, `UpperCenter`, `UpperLeft`, `UpperRight`.
+- Optional: Duration of the touch action in ms.
+
+Examples:
+```
+Touch    /mobileapp[@title='com.dropbox.android']//button[@accessiblename='Enter']
+```
+```
+Touch     /mobileapp[@title='com.dropbox.android']//button[@accessiblename='Enter']    UpperRight    1000
+```
+
+## Double Tap
+Performs a double tap on a mobile element.
+
+Very similar to the `Double Click` keyword.
+
+Parameters:
+- **Required**: RanoreXPath of the mobile element that should get touched.
+- Optional: The location where the element should be touched. Possible values: `Center`, `CenterLeft`, `CenterRight`, `LowerCenter`, `LowerRight`, `LowerLeft`, `UpperCenter`, `UpperLeft`, `UpperRight`.
+
+Examples:
+```
+Double Tap    /mobileapp[@title='com.dropbox.android']//button[@accessiblename='Enter']
+```
+```
+Double Tap    /mobileapp[@title='com.dropbox.android']//button[@accessiblename='Enter']    CenterRight
+```
+
+## Long Touch
+Performs a long touch on a mobile element.
+
+Parameters:
+- **Required**: RanoreXPath of the mobile element that should get touched.
+- Optional: The location where the element should be touched. Possible values: `Center`, `CenterLeft`, `CenterRight`, `LowerCenter`, `LowerRight`, `LowerLeft`, `UpperCenter`, `UpperLeft`, `UpperRight`.
+- Optional: Duration of the touch action in ms.
+
+Examples:
+```
+Long Touch    /mobileapp[@title='com.dropbox.android']//button[@accessiblename='Enter']
+```
+```
+Long Touch    /mobileapp[@title='com.dropbox.android']//button[@accessiblename='Enter']    Center    3000
+```
