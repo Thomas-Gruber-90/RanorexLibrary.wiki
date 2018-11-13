@@ -383,3 +383,48 @@ Long Touch    /mobileapp[@title='com.dropbox.android']//button[@accessiblename='
 ```
 Long Touch    /mobileapp[@title='com.dropbox.android']//button[@accessiblename='Enter']    Center    3000
 ```
+
+## Touch Start
+Starts a touch on a mobile element.
+
+Parameters:
+- **Required**: RanoreXPath of the mobile element that should get touched.
+- Optional: The location where the element should be touched. Possible values: `Center`, `CenterLeft`, `CenterRight`, `LowerCenter`, `LowerRight`, `LowerLeft`, `UpperCenter`, `UpperLeft`, `UpperRight`.
+
+Examples:
+```
+Touch Start    /mobileapp[@title='com.dropbox.android']//container/androidelement/container[@containertype='Frame']/androidelement/container[9]/text    LowerLeft
+```
+
+## Touch Move
+Moves to a specific element.
+
+Must be used after a `Touch Start` keyword (or another `Touch Move`) and can be used to make complex gestures, like swiping.
+
+Parameters:
+- **Required**: RanoreXPath of the mobile element where the movement should end.
+- Optional: The location on the element where the movement should end. Possible values: `Center`, `CenterLeft`, `CenterRight`, `LowerCenter`, `LowerRight`, `LowerLeft`, `UpperCenter`, `UpperLeft`, `UpperRight`.
+- Optional: Duration of the movement action in ms.
+
+Example:
+```
+Touch Move    /mobileapp[@title='com.dropbox.android']//container/androidelement/container[@containertype='Frame']/androidelement/container[9]/text    Center    1500
+```
+
+## Touch End
+Lets a touch action end.
+
+It is normally preceded by a `Touch Start` or a `Touch Move` keyword. It includes a move to the desired end location.
+
+Parameters:
+- **Required**: RanoreXPath of the mobile element where the movement should end.
+- Optional: The location on the element where the movement should end. Possible values: `Center`, `CenterLeft`, `CenterRight`, `LowerCenter`, `LowerRight`, `LowerLeft`, `UpperCenter`, `UpperLeft`, `UpperRight`.
+- Optional: Duration of the movement action in ms.
+
+Examples:
+```
+Touch End    /mobileapp[@title='com.dropbox.android']//container[@containertype='Linear']/container[@containertype='Frame']/container[@containertype='Frame']/androidelement[1]/container[@containertype='Frame']/androidelement/container[@containertype='Frame']/container[3]/text
+```
+```
+Touch End    /mobileapp[@title='com.dropbox.android']//container[@containertype='Linear']/container[@containertype='Frame']/container[@containertype='Frame']/androidelement[1]/container[@containertype='Frame']/androidelement/container[@containertype='Frame']/container[3]/text    CenterRight    50
+```
