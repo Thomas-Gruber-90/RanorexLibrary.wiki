@@ -22,10 +22,14 @@ Now you should have everything in place to run a Robot test. Running a Robot fil
 
 ## Importing the RanorexLibrary into a Robot Test
 
-In order to import the RanorexLibrary into a Robot test, you have to add it as a library in the Settings-section, and you have to give the location of the Ranorex .dll files so the RanorexLibrary knows where to look for them. By default that is the `Program Files(x86)\Ranorex X.Y\Bin` folder.
+In order to import the RanorexLibrary into a Robot test, you have to add it as a library in the Settings-section, and you can also give the location of the Ranorex .dll files so the RanorexLibrary knows where to look for them if they are not installed in the default location (starting from Ranorex 9.0).
 ```
 *** Settings ***
 Library    RanorexLibrary    C:\\Program Files (x86)\\Ranorex 8.3\\Bin
+```
+
+```
+Library    RanorexLibrary
 ```
 
 And from here on you can use the keywords from the RanorexLibrary in your Robot test.
