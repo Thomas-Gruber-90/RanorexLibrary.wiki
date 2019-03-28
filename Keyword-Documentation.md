@@ -428,3 +428,16 @@ Touch End    /mobileapp[@title='com.dropbox.android']//container[@containertype=
 ```
 Touch End    /mobileapp[@title='com.dropbox.android']//container[@containertype='Linear']/container[@containertype='Frame']/container[@containertype='Frame']/androidelement[1]/container[@containertype='Frame']/androidelement/container[@containertype='Frame']/container[3]/text    CenterRight    50
 ```
+
+## Save Screenshot
+Saves a screenshot to the given location.
+
+Parameters:
+- **Required**: RanoreXPath of the element that the screenshot is taken of.
+- **Required**: Name of the image file. Should end with ".png"
+- **Required**: Path to the directory where the screenshot should be saved.
+
+Example:
+```
+Save Screenshot    /form[@controlname='RxMainFrame']//picture[@controlname='RxStudioLogo']    logo.png    C:\\Users\\user\\Documents
+```
