@@ -29,6 +29,7 @@ Library    RanorexLibrary    C:\\Program Files (x86)\\Ranorex 8.3\\Bin
 ```
 
 ```
+*** Settings ***
 Library    RanorexLibrary
 ```
 
